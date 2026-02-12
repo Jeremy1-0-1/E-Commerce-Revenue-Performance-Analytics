@@ -197,5 +197,6 @@ This project reflects how data analytics should function in a business environme
 Not just reporting numbers,
 but enabling informed strategic decisions
 
-A. Jeremiah Martins 
+A. Jeremiah Martins
+
 Junior Data Analyst.
